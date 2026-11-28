@@ -1,8 +1,6 @@
 {
- "last_run": 1795897375.2835958,
+ "last_run": 1795900754.8062274,
  "seen": {
-  "15db562d25e5d8ac": 1795292800.2698882,
-  "36db1d52ec3a8254": 1795295683.048265,
   "8a5066f62772429e": 1795300917.0294306,
   "acfde449bcc61f07": 1795303402.3692343,
   "a4e31aaa997de84b": 1795303403.4403715,
@@ -503,11 +501,15 @@
   "1b1bbbde307428c0": 1795897367.415452,
   "65d96e1ce99771d9": 1795897368.817777,
   "f9210f35b72313fd": 1795897370.956126,
-  "db8b765f3d1898a3": 1795897374.3719578
+  "db8b765f3d1898a3": 1795897374.3719578,
+  "69007329531fc03a": 1795900740.8479545,
+  "7e8c3e58a2d04428": 1795900744.0665877,
+  "36a72eb8fc2ce32a": 1795900746.6772807,
+  "4c8a35796cf4989a": 1795900748.356018,
+  "20b0e55e88781806": 1795900750.8014183,
+  "5edd5da4398ff2db": 1795900752.916015
  },
  "titles": {
-  "83c53a0e774c7999": 1795292800.2698882,
-  "d74a0c82c55bf501": 1795295683.048265,
   "d41de703737f9bd9": 1795300917.0294306,
   "0a26e2d0a44ad6e5": 1795303402.3692343,
   "bcbff3e726e50765": 1795303403.4403715,
@@ -1008,33 +1010,15 @@
   "6f8df92e6553a231": 1795897367.415452,
   "2919c837b8352ee5": 1795897368.817777,
   "0d77d38137ca045b": 1795897370.956126,
-  "d50d1fb592126dd7": 1795897374.3719578
+  "d50d1fb592126dd7": 1795897374.3719578,
+  "40922350f9558a8b": 1795900740.8479545,
+  "94c6214dd67c3f5e": 1795900744.0665877,
+  "3faa4c5f7d7fde6a": 1795900746.6772807,
+  "8567c20aeaccce59": 1795900748.356018,
+  "502e1cec271e4e7f": 1795900750.8014183,
+  "3497779b0740d92e": 1795900752.916015
  },
  "recent": [
-  {
-   "h": "مدرب «ضمك»: سنستعد لـ«النصر» بدءاً من الاثنين — مدرب «ضمك»: سنستعد لـ«النصر» بدءاً من الاثنين الشرق الأوسط",
-   "t": 1795855950.7232213
-  },
-  {
-   "h": "¡Sorpresa arbitral con el penalti del Al-Ahli ante el Al-Nassr! — ¡Sorpresa arbitral con el penalti del Al-Ahli ante el Al-Nassr! Goal.com",
-   "t": 1795866324.8086326
-  },
-  {
-   "h": "Refereeing surprise over Al-Ahli's penalty against Al-Nassr! — Refereeing surprise over Al-Ahli's penalty against Al-Nassr! Goal.com",
-   "t": 1795866327.5756311
-  },
-  {
-   "h": "عودة النصر تصطدم بالحزم — عودة النصر تصطدم بالحزم عكاظ",
-   "t": 1795866329.6071143
-  },
-  {
-   "h": "تقارير: لجنة الحكام تقر بعدم صحة ركلة جزاء الأهلي أمام النصر — تقارير: لجنة الحكام تقر بعدم صحة ركلة جزاء الأهلي أمام النصر يلاكورة",
-   "t": 1795866330.7291646
-  },
-  {
-   "h": "Al Hazem vs Al Nassr: Where to Watch, TV Channel, Live Stream and Kick-Off Time — Al Hazem vs Al Nassr: Where to Watch, TV Channel, Live Stream and Kick-Off Time Goal.com",
-   "t": 1795866332.3806567
-  },
   {
    "h": "Postecoglou desvela sus cartas: Ronaldo y Félix lideran al Al-Nassr ante el Al-Hazm — Postecoglou desvela sus cartas: Ronaldo y Félix lideran al Al-Nassr ante el Al-Hazm Goal.com",
    "t": 1795869559.3598018
@@ -1250,6 +1234,30 @@
   {
    "h": "Al Hazem 0-1 Al Nassr (28 de Nov., 2026) Estadísticas del equipo — Al Hazem 0-1 Al Nassr (28 de Nov., 2026) Estadísticas del equipo ESPN Deportes",
    "t": 1795897374.723753
+  },
+  {
+   "h": "Samu Costa's strike wins it for Al Nassr | Powered by Toyota — Samu Costa's strike wins it for Al Nassr | Powered by Toyota spl.com.sa",
+   "t": 1795900743.1220636
+  },
+  {
+   "h": "النصر يسجل في مباراته الـ100 تواليًا في الدوري — النصر يسجل في مباراته الـ100 تواليًا في الدوري www.spl.com.sa",
+   "t": 1795900745.690357
+  },
+  {
+   "h": "Ronaldo Segu aterriza en Andorra para poner orden y velocidad — Ronaldo Segu aterriza en Andorra para poner orden y velocidad MARCA",
+   "t": 1795900747.5115554
+  },
+  {
+   "h": "João Félix confiesa: «Mil motivos detrás de mi fracaso en el Atlético de Madrid» — João Félix confiesa: «Mil motivos detrás de mi fracaso en el Atlético de Madrid» Goal.com",
+   "t": 1795900749.8698523
+  },
+  {
+   "h": "Joao Felix admits: 1,000 reasons behind my failure at Atletico Madrid — Joao Felix admits: 1,000 reasons behind my failure at Atletico Madrid Goal.com",
+   "t": 1795900751.9135401
+  },
+  {
+   "h": "قانوني لـ«عكاظ»: 6 ضوابط تحكم تمديد عقد فيليكس مع النصر — قانوني لـ«عكاظ»: 6 ضوابط تحكم تمديد عقد فيليكس مع النصر عكاظ",
+   "t": 1795900753.953827
   }
  ],
  "x_user_ids": {
