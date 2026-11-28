@@ -1,5 +1,5 @@
 {
- "last_run": 1795900754.8062274,
+ "last_run": 1795904188.086308,
  "seen": {
   "8a5066f62772429e": 1795300917.0294306,
   "acfde449bcc61f07": 1795303402.3692343,
@@ -507,7 +507,13 @@
   "36a72eb8fc2ce32a": 1795900746.6772807,
   "4c8a35796cf4989a": 1795900748.356018,
   "20b0e55e88781806": 1795900750.8014183,
-  "5edd5da4398ff2db": 1795900752.916015
+  "5edd5da4398ff2db": 1795900752.916015,
+  "8637b3dde2fa5e76": 1795904178.6023633,
+  "d6606c5f65db2247": 1795904179.466575,
+  "2b9acda9fe7c22a6": 1795904180.7621317,
+  "cfb0d847709901d1": 1795904182.2015257,
+  "c28fb3607fab5463": 1795904183.2699285,
+  "ef98fd1fd3a9b5e4": 1795904184.759173
  },
  "titles": {
   "d41de703737f9bd9": 1795300917.0294306,
@@ -1016,33 +1022,15 @@
   "3faa4c5f7d7fde6a": 1795900746.6772807,
   "8567c20aeaccce59": 1795900748.356018,
   "502e1cec271e4e7f": 1795900750.8014183,
-  "3497779b0740d92e": 1795900752.916015
+  "3497779b0740d92e": 1795900752.916015,
+  "e9bfb62ab8f30aaf": 1795904178.6023633,
+  "5a90da2dcdc1a1b2": 1795904179.466575,
+  "096044f6027ecd48": 1795904180.7621317,
+  "189649845513c848": 1795904182.2015257,
+  "94f25ec46567896e": 1795904183.2699285,
+  "a2f1ed9dfb13498f": 1795904184.759173
  },
  "recent": [
-  {
-   "h": "Postecoglou desvela sus cartas: Ronaldo y Félix lideran al Al-Nassr ante el Al-Hazm — Postecoglou desvela sus cartas: Ronaldo y Félix lideran al Al-Nassr ante el Al-Hazm Goal.com",
-   "t": 1795869559.3598018
-  },
-  {
-   "h": "Postecoglou shows his hand: Ronaldo and Felix lead Al-Nassr against Al-Hazem — Postecoglou shows his hand: Ronaldo and Felix lead Al-Nassr against Al-Hazem Goal.com",
-   "t": 1795869560.8600154
-  },
-  {
-   "h": "El hijo de Cristiano Ronaldo tiene más en común con su padre de lo que parece: el gesto que lo delata — Cristiano Ronaldo Jr. volvió a llamar la atención con una actuación que no pasó inadvertida en Arabia Saudí. Más allá de sus dos goles ante el Al Ittihad ...",
-   "t": 1795869562.002561
-  },
-  {
-   "h": "Joao Félix dice que no eligió bien al fichar por el Atlético: \"No es lo ideal para mi fútbol\" — Joao Félix ha explicado en Récord que no eligió bien a la hora de fichar por el Atlético de Madrid en el año 2019 porque no era \"lo ideal\" para sus condiciones futbolísticas. El portugués aclara que ...",
-   "t": 1795869562.8876207
-  },
-  {
-   "h": "Postecoglou abat ses cartes : Ronaldo et Félix mènent Al-Nassr face à Al-Hazem — L'Australien Ange Postecoglou, entraîneur d'Al-Nassr, a dévoilé le onze de départ avec lequel son équipe affrontera Al-Hazem, qui le reçoit ce samedi 28 novembre 2026 lors de la 13e journée de la Rosh ...",
-   "t": 1795869564.836606
-  },
-  {
-   "h": "Postecoglou Buka Kartu: Ronaldo dan Felix Pimpin Al-Nassr Hadapi Al-Hazm — Pelatih asal Australia, Ange Postecoglou, selaku pelatih kepala Al-Nassr, mengumumkan susunan pemain inti yang akan diturunkan timnya saat bertandang ke markas tuan rumah Al-Hazm hari ini, Sabtu, 28 N ...",
-   "t": 1795869566.341502
-  },
   {
    "h": "حبيبنا علي شكراً على نقل التصريح وهو امتداد لتميزك في نقل الاحداث بصورة مختلفة. — حبيبنا علي شكراً على نقل التصريح وهو امتداد لتميزك في نقل الاحداث بصورة مختلفة.\n\nحديث جواو واضح لم يتم حسم الملف حتى الآن والعقد تفعيله ليس تلقائيا ، وكذلك نفى معلومة الاجتماع وإبلاغه بالاستمرار.\n\nختاماً:\nأنا ما يهمني إث",
    "t": 1795873890.854204
@@ -1258,12 +1246,36 @@
   {
    "h": "قانوني لـ«عكاظ»: 6 ضوابط تحكم تمديد عقد فيليكس مع النصر — قانوني لـ«عكاظ»: 6 ضوابط تحكم تمديد عقد فيليكس مع النصر عكاظ",
    "t": 1795900753.953827
+  },
+  {
+   "h": "لغة العقل تفرض على صاحب القرار دعم الفريق خلال فترة الانتقالات الشتوية فهذا الخيار أكثر ضمانا وأقل مخاطرة من تغيير المدرب. — لغة العقل تفرض على صاحب القرار دعم الفريق خلال فترة الانتقالات الشتوية فهذا الخيار أكثر ضمانا وأقل مخاطرة من تغيير المدرب.",
+   "t": 1795904178.893492
+  },
+  {
+   "h": "Jawwy League heats up: Al-Nassr chase Al-Ittihad as three points threaten top spot — Jawwy League heats up: Al-Nassr chase Al-Ittihad as three points threaten top spot Goal.com",
+   "t": 1795904180.0436742
+  },
+  {
+   "h": "Talentos por descubrir en la Liga Jawwy: un portero del Al Ahli brilla y un lateral del Al Nassr evoca a Kompany — Talentos por descubrir en la Liga Jawwy: un portero del Al Ahli brilla y un lateral del Al Nassr evoca a Kompany Goal.com",
+   "t": 1795904181.5981994
+  },
+  {
+   "h": "Talents to watch in the Jawwy League: Al-Ahli goalkeeper shines as Al-Nassr full-back evokes Kompany — Talents to watch in the Jawwy League: Al-Ahli goalkeeper shines as Al-Nassr full-back evokes Kompany Goal.com",
+   "t": 1795904182.6036084
+  },
+  {
+   "h": "الهلال والنصر واﻷهلي يشعلون الصراع على الصدارة — الهلال والنصر واﻷهلي يشعلون الصراع على الصدارة عكاظ",
+   "t": 1795904184.1066434
+  },
+  {
+   "h": "رونالدو يطوي 23 عاماً مع البرتغال... والأزمة تسبق الوداع — رونالدو يطوي 23 عاماً مع البرتغال... والأزمة تسبق الوداع الشرق الأوسط",
+   "t": 1795904186.9249282
   }
  ],
  "x_user_ids": {
   "saadlegal2030": "2002440037972230144"
  },
  "x_since_ids": {
-  "saadlegal2030": "2126674104774193312"
+  "saadlegal2030": "2126802293735748028"
  }
 }
