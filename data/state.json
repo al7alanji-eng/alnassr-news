@@ -1,7 +1,6 @@
 {
- "last_run": 1795954850.2025514,
+ "last_run": 1795959471.0324137,
  "seen": {
-  "f8ff736a489a7d65": 1795354214.0472403,
   "5a56471c836127bf": 1795357532.8652174,
   "5c3f9e9276b8ab75": 1795364163.7389793,
   "1eef9d1bff51080b": 1795364164.4053316,
@@ -542,10 +541,13 @@
   "ec80adb12a5bbadf": 1795944187.6919017,
   "0f50235f56584b56": 1795954846.291102,
   "a5202bf659aac0b2": 1795954847.5976565,
-  "0c66ecbf9fe16049": 1795954848.5654104
+  "0c66ecbf9fe16049": 1795954848.5654104,
+  "b39101e60edf40b8": 1795959464.8047645,
+  "b2ca792e7958d7c7": 1795959466.5596893,
+  "b575eabb04aabe4c": 1795959467.9679773,
+  "0c75ab7caabf3fc2": 1795959469.6342688
  },
  "titles": {
-  "01527fc05465cd8c": 1795354214.0472403,
   "5b0031b1a31f362d": 1795357532.8652174,
   "d6ca0ad8c26861ca": 1795364163.7389793,
   "5e6014893852408d": 1795364164.4053316,
@@ -1086,25 +1088,13 @@
   "d7527214cd3dc687": 1795944187.6919017,
   "ba87e1bcc7192f73": 1795954846.291102,
   "145cde02c686c9e7": 1795954847.5976565,
-  "b6a0301785c9ef77": 1795954848.5654104
+  "b6a0301785c9ef77": 1795954848.5654104,
+  "9a06d4ad77fdce25": 1795959464.8047645,
+  "f740b521c50632af": 1795959466.5596893,
+  "9a711c8a027e9ef7": 1795959467.9679773,
+  "509fac1b227e133b": 1795959469.6342688
  },
  "recent": [
-  {
-   "h": "إنجاز تاريخي.. النصر السعودي يحقق رقمًا تهديفيًا غير مسبوق — إنجاز تاريخي.. النصر السعودي يحقق رقمًا تهديفيًا غير مسبوق يلاكورة",
-   "t": 1795889744.7468262
-  },
-  {
-   "h": "قبل النصر.. القادسية يرتاح يومين — قبل النصر.. القادسية يرتاح يومين صحيفة الرياضية",
-   "t": 1795889745.9282293
-  },
-  {
-   "h": "Félix desvela los secretos de Ronaldo y fija una fecha clave para su futuro en el Al Nassr — Félix desvela los secretos de Ronaldo y fija una fecha clave para su futuro en el Al Nassr Goal.com",
-   "t": 1795889747.3909235
-  },
-  {
-   "h": "البايرن يتعثر أمام هامبورج.. وبادربورن يسحق شالكة بالثمانية — البايرن يتعثر أمام هامبورج.. وبادربورن يسحق شالكة بالثمانية صحيفة الرياضية",
-   "t": 1795894093.8430808
-  },
   {
    "h": "Vídeo: gol histórico de Ivan Toney, que sigue frustrando a Ronaldo y supera a una leyenda del Al-Hilal — Vídeo: gol histórico de Ivan Toney, que sigue frustrando a Ronaldo y supera a una leyenda del Al-Hilal Goal.com",
    "t": 1795894096.722282
@@ -1328,6 +1318,22 @@
   {
    "h": "TV-Guide und Übertragung für Al-Nassr mit CR7: Wo läuft welches Spiel von Cristiano Ronaldo und Co. live im TV und Livestream? — Cristiano Ronaldo und Al-Nassr wollen in der Saudi Professional League und in der AFC Champions League Two angreifen. Wer im TV und Stream überträgt, verrät GOAL. Für Cristiano Ronaldo und Al-Nassr ...",
    "t": 1795954849.3310544
+  },
+  {
+   "h": "Refereeing expert: Al-Hilal's goal should not have stood, and VAR's stance on the Ronaldo incident — Refereeing expert: Al-Hilal's goal should not have stood, and VAR's stance on the Ronaldo incident Goal.com",
+   "t": 1795959465.7462494
+  },
+  {
+   "h": "Un experto arbitral: «El gol del Al Hilal no es válido»; esta es la postura del VAR sobre la jugada de Ronaldo — Un experto arbitral: «El gol del Al Hilal no es válido»; esta es la postura del VAR sobre la jugada de Ronaldo Goal.com",
+   "t": 1795959467.315987
+  },
+  {
+   "h": "خبير تحكيمي: هدف الهلال غير صحيح.. وهذا موقف الفار من لعبة رونالدو — خبير تحكيمي: هدف الهلال غير صحيح.. وهذا موقف الفار من لعبة رونالدو Kooora",
+   "t": 1795959468.6523924
+  },
+  {
+   "h": "Watkins fires Al Hilal back to summit as Al Nassr keep up pressure — Watkins fires Al Hilal back to summit as Al Nassr keep up pressure Saudi Gazette",
+   "t": 1795959470.1978476
   }
  ],
  "x_user_ids": {
