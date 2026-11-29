@@ -1,8 +1,6 @@
 {
- "last_run": 1795965441.740197,
+ "last_run": 1795969165.9516263,
  "seen": {
-  "5c3f9e9276b8ab75": 1795364163.7389793,
-  "1eef9d1bff51080b": 1795364164.4053316,
   "b33fb39dfa5614f6": 1795367739.430607,
   "a044382f4bf4bba8": 1795371034.718239,
   "6f1360632fd4786e": 1795371036.2547915,
@@ -551,11 +549,13 @@
   "8f9b25b1b279eeb7": 1795965434.7608473,
   "be439fe109eeed47": 1795965437.285254,
   "0d43ed1b2bf4be48": 1795965438.5541196,
-  "98275be3923ef650": 1795965439.915155
+  "98275be3923ef650": 1795965439.915155,
+  "d46fc3c8656c8dd8": 1795969156.968964,
+  "78ee374effaf3fcf": 1795969159.3693073,
+  "58fda41c0225a4d0": 1795969161.9682522,
+  "e250b7cdeef7939e": 1795969165.000941
  },
  "titles": {
-  "d6ca0ad8c26861ca": 1795364163.7389793,
-  "5e6014893852408d": 1795364164.4053316,
   "29c8e04ab4db4c47": 1795367739.430607,
   "11ecbdf1810b829b": 1795371034.718239,
   "3a7dce7a09fca535": 1795371036.2547915,
@@ -1104,25 +1104,13 @@
   "cc7e7eb5bc102498": 1795965434.7608473,
   "8213d84b86d54a40": 1795965437.285254,
   "c13dfc5f91a950c6": 1795965438.5541196,
-  "5b0031b1a31f362d": 1795965439.915155
+  "5b0031b1a31f362d": 1795965439.915155,
+  "bcbf8c70386ab7e7": 1795969156.968964,
+  "e22035837cbe2360": 1795969159.3693073,
+  "8b917fbbd632fc15": 1795969161.9682522,
+  "edd25bd8c28b4463": 1795969165.000941
  },
  "recent": [
-  {
-   "h": "El hundimiento de Joao Félix en el Atlético de Madrid: “Se pensaba que era Mbappé o Bellingham” — El hundimiento de Joao Félix en el Atlético de Madrid: “Se pensaba que era Mbappé o Bellingham” MARCA",
-   "t": 1795897368.2125542
-  },
-  {
-   "h": "«Orgulloso de formar parte de ello»: Ronaldo celebra la gesta histórica del Al Nassr — «Orgulloso de formar parte de ello»: Ronaldo celebra la gesta histórica del Al Nassr Goal.com",
-   "t": 1795897369.679101
-  },
-  {
-   "h": "الدوري السعودي للمحترفين ينطلق... والهلال والنصر الوحيدان في عالم «الألف نقطة» — الدوري السعودي للمحترفين ينطلق... والهلال والنصر الوحيدان في عالم «الألف نقطة» الشرق الأوسط",
-   "t": 1795897373.308147
-  },
-  {
-   "h": "Al Hazem 0-1 Al Nassr (28 de Nov., 2026) Estadísticas del equipo — Al Hazem 0-1 Al Nassr (28 de Nov., 2026) Estadísticas del equipo ESPN Deportes",
-   "t": 1795897374.723753
-  },
   {
    "h": "Samu Costa's strike wins it for Al Nassr | Powered by Toyota — Samu Costa's strike wins it for Al Nassr | Powered by Toyota spl.com.sa",
    "t": 1795900743.1220636
@@ -1346,6 +1334,22 @@
   {
    "h": "Al Hazem vs Al Nassr: Saudi Pro League stats & head-to-head — Al Hazem vs Al Nassr: Saudi Pro League stats & head-to-head BBC",
    "t": 1795965440.5869048
+  },
+  {
+   "h": "El arma letal del Al Qadsiah vuelve para amenazar al Al Nassr antes del esperado duelo en la cumbre — El arma letal del Al Qadsiah vuelve para amenazar al Al Nassr antes del esperado duelo en la cumbre Goal.com",
+   "t": 1795969158.4865232
+  },
+  {
+   "h": "Al-Qadsiah's devastating weapon returns to threaten Al-Nassr ahead of eagerly awaited clash — Al-Qadsiah's devastating weapon returns to threaten Al-Nassr ahead of eagerly awaited clash Goal.com",
+   "t": 1795969161.096964
+  },
+  {
+   "h": "النصر يتصدر الدوري السعودي للسيدات... و3 أندية تطارده على اللقب — النصر يتصدر الدوري السعودي للسيدات... و3 أندية تطارده على اللقب الشرق الأوسط",
+   "t": 1795969164.3776908
+  },
+  {
+   "h": "النصر يخسر خدمات 4 لاعبين في لقاء القادسية — يدخل فريق النصر لقاء القادسية المقبل دون خدمات أربعة لاعبين بسبب الإصابة، حيث يتصدر أبرز الأسماء الجناح الفرنسي كينجسلي كومان.",
+   "t": 1795969165.3177557
   }
  ],
  "x_user_ids": {
